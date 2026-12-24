@@ -56,7 +56,7 @@ schema_sql <- list(
       y             DOUBLE,
       xg            DOUBLE,             -- expected goals of the shot
       xgot          DOUBLE,             -- expected goals on target (0 if off target)
-      is_on_target  BOOLEAN,
+      is_on_target  BOOLEAN,            -- on target and not blocked
       is_inside_box BOOLEAN,
       shot_type     VARCHAR,            -- LeftFoot / RightFoot / Header ...
       situation     VARCHAR,            -- RegularPlay / SetPiece / Penalty ...

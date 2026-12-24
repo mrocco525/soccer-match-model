@@ -235,7 +235,11 @@ parse_shots_file <- function(file, match_id) {
       y = pluck_field(s, "y", type = numeric(1)),
       xg = pluck_field(s, "expected_goals", type = numeric(1)),
       xgot = pluck_field(s, "expected_goals_on_target", type = numeric(1)),
-      is_on_target = pluck_field(s, "is_on_target", type = logical(1)),
+      # The feed's is_on_target is also TRUE for shots a defender blocked. The
+      # standard definition of a shot on target leaves those out. is_blocked
+      # is only present when TRUE.
+      is_on_target = pluck_field(s, "is_on_target", type = logical(1)) &
+        !coalesce(pluck_field(s, "is_blocked", type = logical(1)), FALSE),
       is_inside_box = pluck_field(s, "is_inside_box", type = logical(1)),
       shot_type = pluck_field(s, "shot_type"),
       situation = pluck_field(s, "situation"),

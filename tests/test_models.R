@@ -75,3 +75,15 @@ test_that("season-sim scoreline sampler matches the exact scoreline matrix", {
   expect_equal(mean(s$home == 0 & s$away == 1), m[1, 2], tolerance = 0.005)
   expect_equal(mean(s$home > s$away), outcome_probs(m)[["p_home"]], tolerance = 0.01)
 })
+
+test_that("blocked shots are not counted as on target", {
+  shot <- function(id, on, blocked = NULL) {
+    s <- list(id = id, team_id = "t", player = list(id = "p", name = "P"), minute = 1L, x = 90, y = 34, event_type = "AttemptSaved", is_on_target = on)
+    s$is_blocked <- blocked # NULL leaves the field out, as the feed does
+    s
+  }
+  shots <- list(shot("saved", TRUE), shot("blocked", TRUE, TRUE), shot("wide", FALSE))
+  file <- tempfile(fileext = ".json")
+  write(jsonlite::toJSON(list(data = list(periods = list(list(period = "FirstHalf", shots = shots)))), auto_unbox = TRUE), file)
+  expect_equal(parse_shots_file(file, "m")$is_on_target, c(TRUE, FALSE, FALSE))
+})

@@ -31,7 +31,7 @@ The processed tables live in `data/processed/<league>/` (league = `laliga`, `pre
 | x, y | shot location in PitchAPI pitch coordinates (x toward the opponent's goal) |
 | xg | expected goals: the probability that a shot like this is scored, from PitchAPI's xG model |
 | xgot | expected goals on target: post-shot xG using where the shot was placed; 0 when off target |
-| is_on_target | shot on target |
+| is_on_target | shot on target: goals and saved shots. Shots blocked by a defender are **not** on target; PitchAPI's own `is_on_target` flag counts them, so it is combined with `is_blocked` here |
 | is_inside_box | shot taken inside the penalty area |
 | shot_type | body part, e.g. `LeftFoot`, `RightFoot`, `Header` |
 | situation | phase of play, e.g. `RegularPlay`, `SetPiece`, `Penalty`, `FastBreak` |
@@ -49,7 +49,7 @@ The processed tables live in `data/processed/<league>/` (league = `laliga`, `pre
 | opponent_id, opponent | the other team |
 | is_home | TRUE for the home side |
 | goals_for, goals_against | final score from this team's point of view |
-| shots, shots_on_target | this team's shot counts (from `shots`, excluding own goals) |
+| shots, shots_on_target | this team's shot counts (from `shots`, excluding own goals). `shots` includes blocked shots, `shots_on_target` does not |
 | xg, xgot | this team's summed shot xG and xGOT |
 | shots_against, shots_on_target_against, xg_against, xgot_against | the opponent's totals |
 | shots_available | TRUE when the shots response exists, so zeros are real zeros |

@@ -27,7 +27,7 @@ Built by `R/data_store.R` from the CSVs in `data/processed/<league>/`. Every tab
 | x, y | DOUBLE | PitchAPI pitch coordinates |
 | xg | DOUBLE | expected goals |
 | xgot | DOUBLE | expected goals on target (0 when off target) |
-| is_on_target, is_inside_box | BOOLEAN | |
+| is_on_target, is_inside_box | BOOLEAN | is_on_target excludes blocked shots, unlike the raw PitchAPI flag |
 | shot_type, situation, event_type | VARCHAR | foot or header; open play, set piece or penalty; and the outcome |
 
 Own goals are not shots, so a team's goals can exceed what its shots alone explain.
