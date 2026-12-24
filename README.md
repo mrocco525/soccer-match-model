@@ -14,11 +14,16 @@ The short version, in plain English, is in [findings.md](findings.md).
 
 | League | football-data code | Fixtures 2021/22–2026/27 | Played | Shots | Played matches with closing odds |
 |---|---|---|---|---|---|
-| LaLiga | `SP1` | 2,279 | 2,071 | 50,996 | 2,071 of 2,071 |
+| LaLiga | `SP1` | 2,279 (1) | 2,071 | 50,996 | 2,071 of 2,071 |
 | Premier League | `E0` | 2,280 | 2,060 | 53,867 | 2,060 of 2,060 |
 | Bundesliga | `D1` | 1,836 | 1,656 | 44,338 | 1,656 of 1,656 |
-| Serie A | `I1` | 2,281 | 2,061 | 52,671 | 2,060 of 2,060 league matches |
-| Ligue 1 | `F1` | 1,985 | 1,804 | 44,994 | 1,804 of 1,804 |
+| Serie A | `I1` | 2,281 (2) | 2,061 | 52,671 | 2,060 of 2,060 (excludes 1 play-off) |
+| Ligue 1 | `F1` | 1,985 (3) | 1,804 | 44,994 | 1,804 of 1,804 |
+
+Expected fixture counts are 380 per season for 20 clubs and 306 for 18:
+1. LaLiga is one short of 2,280: PitchAPI doesn't list Mallorca v Girona (2023/24), which is in football-data.co.uk.
+2. Serie A is one over 2,280: the 2022/23 Spezia v Hellas Verona relegation tiebreak play-off. It is in "Played" but kept out of league tables and models.
+3. Ligue 1 is one over the expected 1,984 (380 + 380 + 4 × 306): the abandoned first Montpellier v Clermont (2023/24), which PitchAPI keeps as a cancelled fixture next to the replay. It is not counted as played.
 
 - **Sources:**
   - [PitchAPI](https://pitchapi.dev) (free tier) supplies fixtures and results, every shot with xG and xGOT, and team advanced stats.
@@ -105,7 +110,9 @@ The headline xG model is the **recalibrated** one: the raw xG model's probabilit
 A uniform 1/3 guess scores 1.099. Brier scores rank the same way (`output/cross_league_metrics.csv`). Per-season numbers and charts are in `output/<league>/backtest_metrics.csv` and `docs/log_loss_<league>.png`.
 
 - **The market beats every model in every league overall,** and in 18 of 20 league-seasons. The two exceptions are single-season near-ties: Bundesliga 2022/23, where both xG versions edge it by 0.0005–0.0011, and LaLiga 2022/23, where the recalibrated model edges it by 0.0005. That is the expected result: closing prices already include team news, injuries and lineups, and a lot of money is staked on them.
-- **xG beats goals in LaLiga, the Premier League and the Bundesliga**, by 0.008–0.010 per match after recalibration. The two tie in Ligue 1. In Serie A xG gives no edge over goals: the gap goes the other way, but within noise ([docs/serie_a_xg_check.md](docs/serie_a_xg_check.md)).
+- **xG beats goals in LaLiga, the Premier League and the Bundesliga:** by 0.005–0.009 per match like for like (raw xG vs goals), and 0.008–0.010 after recalibration.
+- **The two tie in Ligue 1.**
+- **In Serie A xG gives no edge over goals:** the gap goes the other way (goals 0.990, raw xG 0.995), but within noise ([docs/serie_a_xg_check.md](docs/serie_a_xg_check.md)).
 - **Ligue 1 is the least predictable league for everyone,** including the market.
 
 ### Where is the closing line hardest to beat?
@@ -123,7 +130,7 @@ Gap = model log loss − market log loss on the same matches, with a 95% weekly-
 ![Gap to market by league](docs/cross_league_gap.png)
 
 The best model in each league falls short of the market by 0.012–0.023.
-- **Hardest: Serie A and Ligue 1.** The best model is still about 0.023 behind, and in Serie A that model is the goals model.
+- **Hardest: Serie A and Ligue 1.** The best model is still 0.023 behind in Serie A, where that model is the goals model, and 0.022 behind in Ligue 1.
 - **Closest: LaLiga,** at 0.012 with the recalibrated xG model.
 - **How firm:** the intervals overlap, so this ranking is suggestive, not firm. Every interval stays above zero: no model matches the market in any league.
 
@@ -150,7 +157,7 @@ Coefficient on logit(model) in `outcome ~ logit(market) + logit(model)`, with 95
 ### Sharpness recalibration
 
 The raw xG model's probabilities are flatter than the market's. Each probability is raised to a power T and the three are renormalised, with one T per league per season. T is fitted only on earlier seasons' walk-forward predictions, so there is no look-ahead.
-- **T values:** 1.1 in the Premier League and Bundesliga, about 1.2 in Serie A and Ligue 1, and about 1.27 in LaLiga.
+- **T values** across the four test seasons, with the 2026/27 value in brackets: LaLiga 1.18–1.29 (1.28), Ligue 1 1.19–1.31 (1.17), Premier League 1.10–1.15 (1.11), Bundesliga 0.98–1.09 (1.10) and Serie A 0.99–1.19 (1.20).
 - **Gain:** log loss improves in all five leagues, but only slightly: 0.0055 per match in LaLiga, 0.0024 in Serie A, 0.0010 in the Premier League and 0.0006 in the Bundesliga and Ligue 1. It improves 14 of 20 league-seasons.
 - **What it doesn't change:** it closes little of the gap to the market and leaves the regression coefficients almost unchanged.
 - **Where it lives:** the recalibrated probabilities are the headline xG numbers. A 2026/27 temperature fitted on every finished season is saved in `output/<league>/xg_temperatures.csv`.
@@ -203,7 +210,7 @@ Rating uncertainty pulls the extremes in by 1–3 points (for example Ipswich 91
 
 ## Limits
 
-- **Benchmark quality varies.** In every league, Pinnacle's close is missing for about half of 2025/26 (153–192 matches) and all of 2026/27, so those matches use the market average, which is a softer benchmark. The market still won.
+- **Benchmark quality varies.** In every league, Pinnacle's close is missing for 45–51% of 2025/26 (153–192 matches) and all of 2026/27, so those matches use the market average, which is a softer benchmark. The market still won.
 - **Proportional no-vig** ignores the favourite-longshot bias in how bookmakers spread their margin.
 - **Untuned settings.** The decay rate, ridge strength and two-year window were set in advance and shared by all leagues. Tuning them on earlier seasons might help a little, but tuning them on the test seasons would overstate performance.
 - **xG depends on PitchAPI's xG model**, which isn't documented.

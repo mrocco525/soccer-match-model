@@ -8,20 +8,30 @@ What the soccer match and season model found across LaLiga, the Premier League, 
 
 **1. The closing betting market beats both models in every league.**
 - Market log loss is 0.959–0.978 per league.
-- The best model trails it by 0.012 (LaLiga) to 0.023 (Serie A, Ligue 1).
+- The best model trails it by 0.012 (LaLiga) to 0.022 (Ligue 1) and 0.023 (Serie A).
 - The market won 18 of 20 league-seasons outright. The other two were single-season near-ties (within 0.0011).
 - The closing line already prices in team news, injuries and lineups, which a model of team strength alone can't see. Nothing here supports a betting edge.
 
 **2. Rating teams on expected goals (xG) beats rating them on goals, except in Serie A.**
-- In LaLiga, the Premier League and the Bundesliga, the xG model scores 0.008–0.010 better per match than the same model fit on goals.
-- In Ligue 1 the two tie (1.001 vs 1.002).
-- In Serie A the goals model is slightly better (0.990 vs 0.992), within noise.
-- A model-free check agrees. In Serie A, a team's goal difference over its first 19 games predicted its later points as well as its xG difference did (correlation 0.77 vs 0.76). In the other leagues xG did better.
+- Like for like (raw xG model vs goals model), xG scores 0.005–0.009 better per match in LaLiga, the Premier League and the Bundesliga. After sharpening (result 3), the margin grows to 0.008–0.010.
+- In Ligue 1 the two tie (raw xG 1.001 vs goals 1.002).
+- In Serie A the goals model is better (0.990 vs 0.995 for raw xG; 0.992 after sharpening), within noise.
+- A model-free check, run for LaLiga, the Premier League and Serie A, agrees.
+  - In Serie A, a team's goal difference over its first 19 games predicted its later points as well as its xG difference did (mean correlation 0.77 vs 0.76).
+  - In LaLiga and the Premier League, xG difference did better.
 - Serie A's shot data checked out as complete and consistent, so this is a property of the league in these seasons, not a data fault.
 
 **3. Sharpening the xG model's probabilities helps, but only slightly.**
 - The raw xG model is too cautious: its favourites should be more favoured.
-- Each probability was raised to a power fitted on earlier seasons only, then renormalised. The power is 1.1 in the Premier League and Bundesliga, about 1.2 in Serie A and Ligue 1, and about 1.27 in LaLiga.
+- Each probability was raised to a power fitted on earlier seasons only, then renormalised. Across the four test seasons the power ranged as follows (power for 2026/27 in brackets):
+
+  | League | Power, test seasons | 2026/27 |
+  |---|---|---|
+  | LaLiga | 1.18–1.29 | 1.28 |
+  | Ligue 1 | 1.19–1.31 | 1.17 |
+  | Premier League | 1.10–1.15 | 1.11 |
+  | Bundesliga | 0.98–1.09 | 1.10 |
+  | Serie A | 0.99–1.19 | 1.20 |
 - That improved log loss in every league (0.0006–0.0055 per match) and in 14 of 20 league-seasons. The sharpened version is now the headline xG model.
 - It closed little of the gap to the market.
 
@@ -33,7 +43,7 @@ What the soccer match and season model found across LaLiga, the Premier League, 
 - A plausible but untested cause: the market prices things these ratings miss, such as finishing and goalkeeping quality.
 
 **5. The closing line is hardest to get close to in Serie A and Ligue 1.**
-- The best model there is still about 0.023 per match behind the market, against 0.012 in LaLiga and 0.016–0.019 in the Premier League and Bundesliga.
+- The best model there is still 0.022–0.023 per match behind the market, against 0.012 in LaLiga and 0.016–0.019 in the Premier League and Bundesliga.
 - Ligue 1 is also the least predictable league for everyone: the market itself scores 0.978, against 0.959–0.969 elsewhere.
 - The intervals overlap, so this ranking is suggestive rather than firm.
 
@@ -54,7 +64,7 @@ What the soccer match and season model found across LaLiga, the Premier League, 
 
 - **Team strength only.** No lineups, injuries, rest days or managerial changes: much of what the market knows.
 - **Four test seasons per league.** About 1,200–1,500 matches per league is enough to separate the market from the models, but not to say firmly whether xG beats goals in any single league.
-- **A softer benchmark in recent seasons.** Pinnacle's closing prices are missing for about half of 2025/26 and all of 2026/27, so those matches use the market average.
+- **A softer benchmark in recent seasons.** Pinnacle's closing prices are missing for 45–51% of 2025/26 matches in every league, and for all of 2026/27, so those matches use the market average.
 - **xG is PitchAPI's model,** which isn't documented.
 - **Settings were fixed in advance** (time decay, ridge penalty, two-year window), not tuned.
 - **Season sim simplifications:**
