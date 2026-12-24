@@ -1,0 +1,31 @@
+league,season,n_teams,n_relegated_direct,relegation_playoff_position,note,source_url
+laliga,2021/2022,20,3,,,https://en.wikipedia.org/wiki/La_Liga
+laliga,2022/2023,20,3,,,https://en.wikipedia.org/wiki/La_Liga
+laliga,2023/2024,20,3,,,https://en.wikipedia.org/wiki/La_Liga
+laliga,2024/2025,20,3,,,https://en.wikipedia.org/wiki/La_Liga
+laliga,2025/2026,20,3,,,https://en.wikipedia.org/wiki/La_Liga
+laliga,2026/2027,20,3,,,https://en.wikipedia.org/wiki/La_Liga
+premier_league,2021/2022,20,3,,,https://en.wikipedia.org/wiki/Premier_League
+premier_league,2022/2023,20,3,,,https://en.wikipedia.org/wiki/Premier_League
+premier_league,2023/2024,20,3,,,https://en.wikipedia.org/wiki/Premier_League
+premier_league,2024/2025,20,3,,,https://en.wikipedia.org/wiki/Premier_League
+premier_league,2025/2026,20,3,,,https://en.wikipedia.org/wiki/Premier_League
+premier_league,2026/2027,20,3,,,https://en.wikipedia.org/wiki/Premier_League
+bundesliga,2021/2022,18,2,16,16th plays a two-legged play-off against 3rd in 2. Bundesliga,https://en.wikipedia.org/wiki/Bundesliga
+bundesliga,2022/2023,18,2,16,16th plays a two-legged play-off against 3rd in 2. Bundesliga,https://en.wikipedia.org/wiki/Bundesliga
+bundesliga,2023/2024,18,2,16,16th plays a two-legged play-off against 3rd in 2. Bundesliga,https://en.wikipedia.org/wiki/Bundesliga
+bundesliga,2024/2025,18,2,16,16th plays a two-legged play-off against 3rd in 2. Bundesliga,https://en.wikipedia.org/wiki/Bundesliga
+bundesliga,2025/2026,18,2,16,16th plays a two-legged play-off against 3rd in 2. Bundesliga,https://en.wikipedia.org/wiki/Bundesliga
+bundesliga,2026/2027,18,2,16,16th plays a two-legged play-off against 3rd in 2. Bundesliga,https://en.wikipedia.org/wiki/Bundesliga
+serie_a,2021/2022,20,3,,,https://en.wikipedia.org/wiki/Serie_A
+serie_a,2022/2023,20,3,,"Spezia v Verona was a tiebreak play-off between teams level on points, not a format play-off",https://en.wikipedia.org/wiki/Serie_A
+serie_a,2023/2024,20,3,,,https://en.wikipedia.org/wiki/Serie_A
+serie_a,2024/2025,20,3,,,https://en.wikipedia.org/wiki/Serie_A
+serie_a,2025/2026,20,3,,,https://en.wikipedia.org/wiki/Serie_A
+serie_a,2026/2027,20,3,,,https://en.wikipedia.org/wiki/Serie_A
+ligue_1,2021/2022,20,2,18,"19th and 20th down; 18th (Saint-Etienne) lost the play-off to Auxerre",https://en.wikipedia.org/wiki/Ligue_1_relegation/promotion_play-offs
+ligue_1,2022/2023,20,4,,"Four down and no play-off, to cut the league to 18 clubs",https://www.ligue1.com/Articles/Opinion/2023/04/20/why-will-four-teams-be-relegated-ligue-1-strasbourg-nantes-auxerre
+ligue_1,2023/2024,18,2,16,"17th and 18th down; 16th (Metz) lost the play-off to Saint-Etienne",https://en.wikipedia.org/wiki/Ligue_1_relegation/promotion_play-offs
+ligue_1,2024/2025,18,2,16,17th and 18th down; 16th plays the Ligue 2 play-off winner,https://en.wikipedia.org/wiki/Ligue_1_relegation/promotion_play-offs
+ligue_1,2025/2026,18,2,16,17th and 18th down; 16th plays the Ligue 2 play-off winner,https://en.wikipedia.org/wiki/Ligue_1_relegation/promotion_play-offs
+ligue_1,2026/2027,18,2,16,17th and 18th down; 16th plays the Ligue 2 play-off winner,https://en.wikipedia.org/wiki/Ligue_1_relegation/promotion_play-offs

@@ -1,0 +1,27 @@
+football_data,pitchapi,method
+Ajaccio,AC Ajaccio,normalised
+Angers,Angers,exact
+Auxerre,Auxerre,exact
+Bordeaux,Bordeaux,exact
+Brest,Brest,exact
+Clermont,Clermont Foot,fuzzy (distance 0)
+Le Havre,Le Havre,exact
+Le Mans,Le Mans,exact
+Lens,Lens,exact
+Lille,Lille,exact
+Lorient,Lorient,exact
+Lyon,Lyon,exact
+Marseille,Marseille,exact
+Metz,Metz,exact
+Monaco,Monaco,exact
+Montpellier,Montpellier,exact
+Nantes,Nantes,exact
+Nice,Nice,exact
+Paris FC,Paris FC,exact
+Paris SG,Paris FC,fuzzy (distance 0)
+Reims,Reims,exact
+Rennes,Rennes,exact
+St Etienne,Saint-Étienne,fuzzy (distance 3)
+Strasbourg,Strasbourg,exact
+Toulouse,Toulouse,exact
+Troyes,Troyes,exact

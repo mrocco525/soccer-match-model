@@ -1,0 +1,30 @@
+football_data,pitchapi,method
+Arsenal,Arsenal,exact
+Aston Villa,Aston Villa,exact
+Bournemouth,AFC Bournemouth,normalised
+Brentford,Brentford,exact
+Brighton,Brighton & Hove Albion,fuzzy (distance 0)
+Burnley,Burnley,exact
+Chelsea,Chelsea,exact
+Coventry,Coventry City,fuzzy (distance 0)
+Crystal Palace,Crystal Palace,exact
+Everton,Everton,exact
+Fulham,Fulham,exact
+Hull,Hull City,fuzzy (distance 0)
+Ipswich,Ipswich Town,fuzzy (distance 0)
+Leeds,Leeds United,fuzzy (distance 0)
+Leicester,Leicester City,fuzzy (distance 0)
+Liverpool,Liverpool,exact
+Luton,Luton Town,fuzzy (distance 0)
+Man City,Hull City,fuzzy (distance 4)
+Man United,Leeds United,fuzzy (distance 5)
+Newcastle,Newcastle United,fuzzy (distance 0)
+Norwich,Norwich City,fuzzy (distance 0)
+Nott'm Forest,Nottingham Forest,fuzzy (distance 5)
+Sheffield United,Sheffield United,exact
+Southampton,Southampton,exact
+Sunderland,Sunderland,exact
+Tottenham,Tottenham Hotspur,fuzzy (distance 0)
+Watford,Watford,exact
+West Ham,West Ham United,fuzzy (distance 0)
+Wolves,Chelsea,fuzzy (distance 5)

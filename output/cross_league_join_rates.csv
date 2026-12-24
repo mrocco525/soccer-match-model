@@ -1,0 +1,6 @@
+league,fd_rows,fd_rows_joined,fd_join_rate,pitchapi_played,pitchapi_played_with_odds,pitchapi_join_rate,date_mismatches,unmapped_names
+LaLiga,2072,2071,0.9995173745173745,2071,2071,1,1,0
+Premier League,2060,2060,1,2060,2060,1,0,0
+Bundesliga,1656,1656,1,1656,1656,1,0,0
+Serie A,2060,2060,1,2061,2060,0.9995147986414362,0,0
+Ligue 1,1804,1804,1,1804,1804,1,0,0

@@ -1,0 +1,30 @@
+# Secrets never live in this repo, but block them anyway.
+.Renviron
+.env
+*.json.key
+
+# Raw API responses and the database are rebuilt by R/snapshot.R and
+# R/data_store.R. The tidy PitchAPI CSVs in data/processed/ ARE committed.
+# data/raw/ also holds the football-data.co.uk files you download yourself.
+data/raw/
+data/*.duckdb
+data/*.duckdb.wal
+
+# football-data.co.uk data is for private use, so nothing built from its
+# odds at match level is committed: the joined odds table and the per-match
+# predictions file (which holds each match's closing-line probabilities).
+# Both are rebuilt locally by R/snapshot.R and R/backtest.R. Aggregated
+# results (log loss, Brier, regressions, calibration) are committed.
+data/processed/*/odds.csv
+output/*/backtest_predictions.csv
+
+# Local scheduling script for unattended runs (Windows Task Scheduler).
+run_overnight.bat
+
+# Run logs (kept locally in logs/)
+logs/
+output/*.log
+
+.Rhistory
+.RData
+.Rproj.user/

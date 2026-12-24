@@ -1,0 +1,141 @@
+league,football_data,pitchapi
+laliga,Alaves,Deportivo Alavés
+laliga,Ath Bilbao,Athletic Club
+laliga,Ath Madrid,Atlético Madrid
+laliga,Betis,Real Betis
+laliga,Celta,Celta Vigo
+laliga,Espanol,Espanyol
+laliga,Oviedo,Real Oviedo
+laliga,Sociedad,Real Sociedad
+laliga,Vallecano,Rayo Vallecano
+laliga,Almeria,Almería
+laliga,Cadiz,Cádiz
+laliga,Granada,Granada
+laliga,Las Palmas,Las Palmas
+laliga,Leganes,Leganés
+laliga,Valladolid,Real Valladolid
+laliga,Huesca,Huesca
+laliga,Eibar,Eibar
+laliga,Elche,Elche
+laliga,Levante,Levante
+laliga,Mallorca,Mallorca
+laliga,Osasuna,Osasuna
+laliga,Getafe,Getafe
+laliga,Girona,Girona
+laliga,Barcelona,Barcelona
+laliga,Real Madrid,Real Madrid
+laliga,Sevilla,Sevilla
+laliga,Valencia,Valencia
+laliga,Villarreal,Villarreal
+laliga,Santander,Racing Santander
+laliga,La Coruna,Deportivo A Coruña
+laliga,Malaga,Málaga
+premier_league,Arsenal,Arsenal
+premier_league,Aston Villa,Aston Villa
+premier_league,Bournemouth,AFC Bournemouth
+premier_league,Brentford,Brentford
+premier_league,Brighton,Brighton & Hove Albion
+premier_league,Burnley,Burnley
+premier_league,Chelsea,Chelsea
+premier_league,Coventry,Coventry City
+premier_league,Crystal Palace,Crystal Palace
+premier_league,Everton,Everton
+premier_league,Fulham,Fulham
+premier_league,Hull,Hull City
+premier_league,Ipswich,Ipswich Town
+premier_league,Leeds,Leeds United
+premier_league,Leicester,Leicester City
+premier_league,Liverpool,Liverpool
+premier_league,Luton,Luton Town
+premier_league,Man City,Manchester City
+premier_league,Man United,Manchester United
+premier_league,Newcastle,Newcastle United
+premier_league,Norwich,Norwich City
+premier_league,Nott'm Forest,Nottingham Forest
+premier_league,Sheffield United,Sheffield United
+premier_league,Southampton,Southampton
+premier_league,Sunderland,Sunderland
+premier_league,Tottenham,Tottenham Hotspur
+premier_league,Watford,Watford
+premier_league,West Ham,West Ham United
+premier_league,Wolves,Wolverhampton Wanderers
+serie_a,Atalanta,Atalanta
+serie_a,Bologna,Bologna
+serie_a,Cagliari,Cagliari
+serie_a,Como,Como
+serie_a,Cremonese,Cremonese
+serie_a,Empoli,Empoli
+serie_a,Fiorentina,Fiorentina
+serie_a,Frosinone,Frosinone
+serie_a,Genoa,Genoa
+serie_a,Inter,Inter
+serie_a,Juventus,Juventus
+serie_a,Lazio,Lazio
+serie_a,Lecce,Lecce
+serie_a,Milan,Milan
+serie_a,Monza,Monza
+serie_a,Napoli,Napoli
+serie_a,Parma,Parma
+serie_a,Pisa,Pisa
+serie_a,Roma,Roma
+serie_a,Salernitana,Salernitana
+serie_a,Sampdoria,Sampdoria
+serie_a,Sassuolo,Sassuolo
+serie_a,Spezia,Spezia
+serie_a,Torino,Torino
+serie_a,Udinese,Udinese
+serie_a,Venezia,Venezia
+serie_a,Verona,Hellas Verona
+bundesliga,Augsburg,Augsburg
+bundesliga,Bayern Munich,Bayern München
+bundesliga,Bielefeld,Arminia Bielefeld
+bundesliga,Bochum,Bochum
+bundesliga,Darmstadt,Darmstadt
+bundesliga,Dortmund,Borussia Dortmund
+bundesliga,Ein Frankfurt,Eintracht Frankfurt
+bundesliga,Elversberg,Elversberg
+bundesliga,FC Koln,1. FC Köln
+bundesliga,Freiburg,Freiburg
+bundesliga,Greuther Furth,Greuther Fürth
+bundesliga,Hamburg,Hamburger SV
+bundesliga,Heidenheim,FC Heidenheim
+bundesliga,Hertha,Hertha BSC
+bundesliga,Hoffenheim,Hoffenheim
+bundesliga,Holstein Kiel,Holstein Kiel
+bundesliga,Leverkusen,Bayer Leverkusen
+bundesliga,M'gladbach,Borussia Mönchengladbach
+bundesliga,Mainz,Mainz 05
+bundesliga,Paderborn,Paderborn
+bundesliga,RB Leipzig,RB Leipzig
+bundesliga,Schalke 04,Schalke 04
+bundesliga,St Pauli,St. Pauli
+bundesliga,Stuttgart,VfB Stuttgart
+bundesliga,Union Berlin,Union Berlin
+bundesliga,Werder Bremen,Werder Bremen
+bundesliga,Wolfsburg,Wolfsburg
+ligue_1,Ajaccio,AC Ajaccio
+ligue_1,Angers,Angers
+ligue_1,Auxerre,Auxerre
+ligue_1,Bordeaux,Bordeaux
+ligue_1,Brest,Brest
+ligue_1,Clermont,Clermont Foot
+ligue_1,Le Havre,Le Havre
+ligue_1,Le Mans,Le Mans
+ligue_1,Lens,Lens
+ligue_1,Lille,Lille
+ligue_1,Lorient,Lorient
+ligue_1,Lyon,Lyon
+ligue_1,Marseille,Marseille
+ligue_1,Metz,Metz
+ligue_1,Monaco,Monaco
+ligue_1,Montpellier,Montpellier
+ligue_1,Nantes,Nantes
+ligue_1,Nice,Nice
+ligue_1,Paris FC,Paris FC
+ligue_1,Paris SG,Paris Saint-Germain
+ligue_1,Reims,Reims
+ligue_1,Rennes,Rennes
+ligue_1,St Etienne,Saint-Étienne
+ligue_1,Strasbourg,Strasbourg
+ligue_1,Toulouse,Toulouse
+ligue_1,Troyes,Troyes

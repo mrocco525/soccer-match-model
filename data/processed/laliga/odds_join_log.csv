@@ -1,0 +1,3 @@
+issue,team,season,home,away,fd_date,match_id,date,date_diff_days
+odds_row_without_pitchapi_match,,2023/2024,Mallorca,Girona,2024-03-03,,,
+date_mismatch_over_1_day,,2026/2027,Vallecano,Ath Bilbao,2026-10-10,m_19qggZ,,-60

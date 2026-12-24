@@ -1,0 +1,28 @@
+football_data,pitchapi,method
+Augsburg,Augsburg,exact
+Bayern Munich,Bayern München,fuzzy (distance 3)
+Bielefeld,Arminia Bielefeld,fuzzy (distance 0)
+Bochum,Bochum,exact
+Darmstadt,Darmstadt,exact
+Dortmund,Borussia Dortmund,fuzzy (distance 0)
+Ein Frankfurt,Eintracht Frankfurt,fuzzy (distance 6)
+Elversberg,Elversberg,exact
+FC Koln,1. FC Köln,normalised
+Freiburg,Freiburg,exact
+Greuther Furth,Greuther Fürth,normalised
+Hamburg,Hamburger SV,fuzzy (distance 0)
+Heidenheim,FC Heidenheim,normalised
+Hertha,Hertha BSC,fuzzy (distance 0)
+Hoffenheim,Hoffenheim,exact
+Holstein Kiel,Holstein Kiel,exact
+Leverkusen,Bayer Leverkusen,fuzzy (distance 0)
+M'gladbach,Augsburg,fuzzy (distance 8)
+Mainz,Mainz 05,normalised
+Paderborn,Paderborn,exact
+RB Leipzig,RB Leipzig,exact
+Schalke 04,Schalke 04,exact
+St Pauli,St. Pauli,normalised
+Stuttgart,VfB Stuttgart,normalised
+Union Berlin,Union Berlin,exact
+Werder Bremen,Werder Bremen,exact
+Wolfsburg,Wolfsburg,exact
