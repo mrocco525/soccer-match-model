@@ -214,6 +214,7 @@ Rating uncertainty pulls the extremes in by 1–3 points (for example Ipswich 91
 - **Proportional no-vig** ignores the favourite-longshot bias in how bookmakers spread their margin.
 - **Untuned settings.** The decay rate, ridge strength and two-year window were set in advance and shared by all leagues. Tuning them on earlier seasons might help a little, but tuning them on the test seasons would overstate performance.
 - **xG depends on PitchAPI's xG model**, which isn't documented.
+- **2026/27 has more shots, and the rise is real.** Matches average 28.5 shots so far, against 25.2 in 2025/26, and xG is up from 2.83 to 3.14. PitchAPI didn't change its counting: its totals still match football-data.co.uk's official shot counts (ratio 1.002), which rose by the same amount. The models haven't been adjusted for the higher-scoring season beyond their usual refitting.
 - **Team strength only.** There are no lineups, injuries, rest days or managerial changes, which is much of what the market knows.
 - **Season sim simplifications:** ratings are frozen for the rest of the season, ties break on goal difference then goals scored (several leagues use head-to-head first), relegation play-offs are not simulated, and future deductions are not predicted.
 - **No rating drift.** Frozen ratings could make the sim overconfident, which drift (ratings that random-walk through the simulated season) would correct. The sim backtest from 23 December over 386 team-seasons showed no overconfidence, so drift wasn't added. It remains untested for runs earlier in the season.
